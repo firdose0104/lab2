@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Level 1 - Separate Boxes</title>
+  <style>
+    .box {
+      width: 200px;
+      height: 80px;
+      border: 80px;
+      border: 2px solid;
+      margin: 40px;
+      box-shadow: 500px;
+      background-color: aqua;
+      text-decoration: underline;
+      /* Missing border size */
+      padding: 25px;
+      /*  fix it */
+      margin: 20px;
+      /*  All boxes stick together */
+      box-shadow: 10px 8px 6px;
+      /* Add shadow properly */
+    }
+
+    h3 {
+      text-decoration: 10px;
+      /* Should be something else */
+      text-shadow: 2px;
+      /* Invisible, fix */
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h3>Box 1</h3>
+    <p>First container</p>
+  </div>
+  <div class="box">
+    <h3>Box 2</h3>
+    <p>Second container</p>
+  </div>
+  <div class="box">
+    <h3>Box 3</h3>
+    <p>Third container</p>
+  </div>
+</body>
+
+</html>
